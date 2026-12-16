@@ -1,0 +1,32 @@
+{
+	"name" : "Dmitry Petrushenya",
+	"phoneNumber" : "+375445415395",
+	"email" : "nemesis2st@gmail.com",
+	"linkedin" : "www.linkedin.com/in/iexecutor",
+	"experience" : [
+		{"company" : "Center for Banking Technologies",
+		"position" : "developer",
+		"resposibilities" : "software depelopment"}
+	],
+	"eduction" : [
+		{"name" : "BSUIR",
+		"specialization" : "programmer",
+		"graduationYear" : "2023"}
+	],
+	"location" : "Misnk",
+	"portfolio" : "https://github.com/IExecutorI",
+	"courses" : [
+		{"name" : "Testing. Advanced level",
+		"year" : "2026"}
+	],
+	"languages" : [
+		{"name" : "russian",
+		"level" : "native"},
+		
+		{"name" : "belarussian",
+		"level" : "native"},
+		
+		{"name" : "english",
+		"level" : "B1 (intermediate)"}
+	]
+}
